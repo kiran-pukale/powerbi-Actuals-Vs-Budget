@@ -6,8 +6,3 @@
 
 ## 📁 Files
 - [Actuals Vs Budget.pdf](https://github.com/user-attachments/files/26925668/Actuals.Vs.Budget.pdf)
-
-
-## 🔗 Download
-[Download PBIX](link)
-[View PDF](link)
